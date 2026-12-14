@@ -1,11 +1,11 @@
 Les outils mathématiques et informatiques:
 1) la mathématique:
--La probabilité.
+-La probabilité(les chaînes de Markov).
 
 2) l'informatique(python):
 -les conditions(if/elif/else). 
 -les boucles for/while. 
--les matrices(tepedarray).
+-les matrices(tepedarray/les chaînes de Markov).
 Les bibliothèques:
 -numpy
 -math
